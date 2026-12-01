@@ -1,7 +1,7 @@
 
 ### Black Magic at Science 🎩
 
-📅 30 Nov 2026 13:09:27
+📅 01 Dec 2026 21:15:27
 
 🔥 Love reading papers
 
